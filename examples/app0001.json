@@ -1,0 +1,13 @@
+{
+  "sample_id": "APP0001",
+  "m_site": {
+    "Mn": "0.600",
+    "Fe": "0.354",
+    "Mg": "0.016",
+    "Zn": "0.010",
+    "Ni": "0.008",
+    "Ti": "0.006",
+    "Zr": "0.006"
+  },
+  "objective": "Prioritize cycling retention at 1 C while considering high-rate discharge capacity."
+}

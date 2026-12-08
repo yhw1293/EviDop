@@ -1,0 +1,16 @@
+{
+  "a": "candidate-a",
+  "b": "candidate-b",
+  "numerical": {
+    "candidate-a": "0.61",
+    "candidate-b": "0.58"
+  },
+  "language_ab": {
+    "candidate-a": "0.53",
+    "candidate-b": "0.78"
+  },
+  "language_ba": {
+    "candidate-a": "0.55",
+    "candidate-b": "0.80"
+  }
+}

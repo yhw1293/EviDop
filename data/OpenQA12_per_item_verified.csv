@@ -1,0 +1,13 @@
+benchmark_id,source_id,qwen3_base_strict,qwen3_base_claim_coverage,qwen3_base_judge_disagreement,qwen_plus_strict,qwen_plus_claim_coverage,qwen_plus_judge_disagreement,deepseek_v3.2_strict,deepseek_v3.2_claim_coverage,deepseek_v3.2_judge_disagreement,qwen3_tuned_strict,qwen3_tuned_claim_coverage,qwen3_tuned_judge_disagreement
+MT-01,MT26,1,1,0,1,1,0,1,1,0,1,1,0
+MT-02,MT26,0,0.16666666666666666,0,1,1,0,0,0.8333333333333333,1,1,1,0
+MT-03,MT26,0,0.8333333333333333,1,0,0.5,0,0,0.8333333333333333,1,1,1,0
+NA-01,NA26,1,1,0,1,1,0,1,1,0,1,1,0
+NA-02,NA26,1,1,0,1,1,0,1,1,0,1,1,0
+NA-03,NA26,0,0.6666666666666666,0,1,1,0,1,1,0,1,1,0
+VM-01,VM26,1,1,0,1,1,0,1,1,0,1,1,0
+VM-02,VM26,0,0.6666666666666666,1,0,0.6666666666666666,1,1,1,0,1,1,0
+VM-03,VM26,1,1,0,1,1,0,1,1,0,1,1,0
+W-01,W26,1,1,0,1,1,0,1,1,0,1,1,0
+W-02,W26,1,1,0,1,1,0,1,1,0,1,1,0
+W-03,W26,0,0.6666666666666666,0,0,0.8333333333333333,1,0,0.6666666666666666,0,1,1,0

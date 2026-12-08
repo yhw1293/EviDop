@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated EviDop manuscript when using these release utilities."
+title: "EviDop: Code for Mn-Rich LMFP Dopant Screening and Ratio Optimization"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Wang
+    given-names: Yi-Hao
+  - family-names: Chen
+    given-names: Jun-Jie
+  - family-names: Gao
+    given-names: Ze-Feng
+  - family-names: Yuan
+    given-names: Xuan-Yi
+  - family-names: Lu
+    given-names: Zhong-Yi

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidop-lmfp"
+version = "0.1.0"
+description = "Release utilities for EviDop and Mn-rich LMFP cathodes"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+inference = [
+    "torch>=2.3,<3",
+    "transformers>=4.51,<5",
+    "peft>=0.15,<1",
+    "accelerate>=1.3,<2",
+    "safetensors>=0.4,<1",
+]
+
+[project.scripts]
+evidop = "evidop.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["evidop"]
